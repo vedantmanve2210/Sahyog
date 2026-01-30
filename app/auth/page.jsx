@@ -161,7 +161,7 @@ export default function AuthPage() {
             <div className="p-2 bg-primary-foreground/20 rounded-lg">
               <Heart className="h-6 w-6" />
             </div>
-            <span className="text-2xl font-bold">ImpactBridge</span>
+            <span className="text-2xl font-bold">Sahyog</span>
           </Link>
           
           <motion.div
@@ -175,7 +175,7 @@ export default function AuthPage() {
             </h1>
             <p className="text-lg text-primary-foreground/80 mb-8 leading-relaxed">
               Whether you're a donor looking to make an impact or an NGO seeking to 
-              amplify your cause, ImpactBridge connects you with a global community 
+              amplify your cause, Sahyog connects you with a global community 
               of changemakers.
             </p>
           </motion.div>
@@ -231,7 +231,7 @@ export default function AuthPage() {
             <div className="p-2 bg-primary/10 rounded-lg">
               <Heart className="h-6 w-6 text-primary" />
             </div>
-            <span className="text-2xl font-bold text-foreground">ImpactBridge</span>
+            <span className="text-2xl font-bold text-foreground">Sahyog</span>
           </div>
 
           <Card className="border-border/50 shadow-lg">

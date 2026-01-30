@@ -6,7 +6,7 @@ import { CreatePost } from "@/components/community/create-post";
 import { AIChatbot } from "@/components/ai-chatbot";
 
 export const metadata = {
-  title: "Community - ImpactBridge",
+  title: "Community - Sahyog",
   description: "Connect with donors, volunteers, and NGOs. Share stories and experiences.",
 };
 

@@ -9,7 +9,7 @@ import { AIInsightsPanel } from "@/components/ngo/ai-insights-panel";
 import { AIChatbot } from "@/components/ai-chatbot";
 
 export const metadata = {
-  title: "NGO Dashboard - ImpactBridge",
+  title: "NGO Dashboard - Sahyog",
   description: "Manage your campaigns, track donations, and engage with your donors.",
 };
 

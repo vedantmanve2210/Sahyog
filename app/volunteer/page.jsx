@@ -6,7 +6,7 @@ import { VolunteerFilters } from "@/components/volunteer/volunteer-filters";
 import { AIChatbot } from "@/components/ai-chatbot";
 
 export const metadata = {
-  title: "Volunteer Opportunities - ImpactBridge",
+  title: "Volunteer Opportunities - Sahyog",
   description: "Find volunteer opportunities that match your skills and interests. Make a hands-on difference.",
 };
 

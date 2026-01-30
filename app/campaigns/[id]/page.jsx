@@ -15,7 +15,7 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: `${campaign.title} - ImpactBridge`,
+    title: `${campaign.title} - Sahyog`,
     description: campaign.description,
   };
 }

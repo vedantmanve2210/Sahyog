@@ -48,7 +48,7 @@ export function Footer() {
               <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
                 <Heart className="h-5 w-5 text-primary-foreground" fill="currentColor" />
               </div>
-              <span className="text-xl font-semibold tracking-tight">ImpactBridge</span>
+              <span className="text-xl font-semibold tracking-tight">Sahyog</span>
             </Link>
             <p className="max-w-md text-muted-foreground">
               Connecting donors with causes that matter. Our platform enables transparent
@@ -138,7 +138,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 sm:flex-row">
           <p className="text-sm text-muted-foreground">
-            2026 ImpactBridge. All rights reserved.
+            2026 Sahyog. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             {socialLinks.map((social) => (

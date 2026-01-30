@@ -50,7 +50,7 @@ export function HeroSection() {
             <p 
               className={`mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground transition-all duration-700 delay-200 ${mounted ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}
             >
-              ImpactBridge connects donors with verified NGOs worldwide. 
+              Sahyog connects donors with verified NGOs worldwide. 
               Track your impact in real-time, engage with communities, and 
               make every donation count with AI-powered transparency.
             </p>

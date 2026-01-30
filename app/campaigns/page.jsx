@@ -5,7 +5,7 @@ import { CampaignsFilters } from "@/components/campaigns/campaigns-filters";
 import { AIChatbot } from "@/components/ai-chatbot";
 
 export const metadata = {
-  title: "Discover Campaigns - ImpactBridge",
+  title: "Discover Campaigns - Sahyog",
   description: "Browse and support verified campaigns from NGOs worldwide. Find causes that match your values.",
 };
 

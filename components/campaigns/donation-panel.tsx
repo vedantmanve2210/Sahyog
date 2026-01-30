@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -28,6 +29,7 @@ interface DonationPanelProps {
 const suggestedAmounts = [25, 50, 100, 250, 500, 1000];
 
 export function DonationPanel({ campaign }: DonationPanelProps) {
+  const router = useRouter();
   const [selectedAmount, setSelectedAmount] = useState<number | null>(100);
   const [customAmount, setCustomAmount] = useState("");
   const [isRecurring, setIsRecurring] = useState(false);
@@ -40,9 +42,13 @@ export function DonationPanel({ campaign }: DonationPanelProps) {
   const totalAmount = donationAmount + platformFee;
 
   const handleDonate = () => {
-    toast.success("Thank you for your donation!", {
-      description: `Your ${isRecurring ? "monthly" : "one-time"} donation of ₹${totalAmount.toFixed(2)} will make a real difference.`,
+    if (donationAmount <= 0) return;
+    const params = new URLSearchParams({
+      campaignId: campaign.id,
+      amount: totalAmount.toFixed(2),
+      campaignTitle: campaign.title,
     });
+    router.push(`/donate/checkout?${params.toString()}`);
   };
 
   return (

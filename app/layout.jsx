@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"], variable: '--font-inter' });
 const dmSans = DM_Sans({ subsets: ["latin"], variable: '--font-dm-sans' });
 
 export const metadata = {
-  title: 'ImpactBridge - NGO Fundraising & Community Platform',
+  title: 'Sahyog - NGO Fundraising & Community Platform',
   description: 'Connect donors with causes that matter. Transparent fundraising, impact tracking, and community engagement for NGOs worldwide.',
   keywords: ['NGO', 'fundraising', 'donations', 'charity', 'nonprofit', 'volunteer', 'impact'],
   icons: {
