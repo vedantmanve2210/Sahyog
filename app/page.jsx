@@ -1,0 +1,26 @@
+import { Header } from "@/components/header";
+import { Footer } from "@/components/footer";
+import { HeroSection } from "@/components/landing/hero-section";
+import { FeaturesSection } from "@/components/landing/features-section";
+import { CampaignsPreview } from "@/components/landing/campaigns-preview";
+import { TestimonialsSection } from "@/components/landing/testimonials-section";
+import { CTASection } from "@/components/landing/cta-section";
+import { AIChatbot } from "@/components/ai-chatbot";
+
+export default function HomePage() {
+  return (
+    <div className="flex min-h-screen flex-col">
+      <Header />
+      <main className="flex-1">
+        <HeroSection />
+        <FeaturesSection />
+        <CampaignsPreview />
+        <TestimonialsSection />
+        <CTASection />
+      </main>
+      <Footer />
+      <AIChatbot />
+    </div>
+  );
+}
+
