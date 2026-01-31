@@ -1,0 +1,488 @@
+{
+  "metadata": {
+    "platform": "ImpactBridge",
+    "tagline": "Connect Hearts, Transform Lives",
+    "description": "ImpactBridge is an AI-powered NGO fundraising and community platform. It connects donors with verified NGOs worldwide. The platform enables transparent fundraising, impact tracking, and community engagement for NGOs worldwide.",
+    "keywords": ["NGO", "fundraising", "donations", "charity", "nonprofit", "volunteer", "impact"],
+    "generated_for": "RAG AI chatbot - feed this data for retrieval-augmented Q&A",
+    "version": "1.0"
+  },
+
+  "platform": {
+    "name": "ImpactBridge",
+    "tagline": "Connect Hearts, Transform Lives",
+    "about": "ImpactBridge connects donors with verified NGOs worldwide. Track your impact in real-time, engage with communities, and make every donation count with AI-powered transparency. Our platform enables transparent fundraising, impact tracking, and community engagement for NGOs worldwide.",
+    "how_it_works": [
+      "Discover campaigns: Browse verified NGO campaigns by cause, location, or organization",
+      "Donate: One-time or recurring donations with secure payment",
+      "Track impact: Real-time updates, photos, and impact reports from NGOs",
+      "Engage: Join community discussions, volunteer opportunities, and success stories"
+    ],
+    "stats": {
+      "total_raised": "₹12.5M+",
+      "total_raised_description": "Funds distributed to NGOs",
+      "active_donors": "45,000+",
+      "active_donors_description": "People making a difference",
+      "ngos_supported": "350+",
+      "ngos_supported_description": "Organizations worldwide",
+      "countries_reached": "85+",
+      "countries_reached_description": "Global impact"
+    },
+    "features": [
+      {
+        "title": "Verified NGOs",
+        "description": "Every organization is thoroughly vetted and verified. We ensure your donations reach legitimate causes.",
+        "benefits": ["Background checks", "Financial audits", "Impact verification"]
+      },
+      {
+        "title": "Real-Time Impact",
+        "description": "Track exactly how your donations are used with live updates, photos, and detailed impact reports.",
+        "benefits": ["Live progress tracking", "Photo updates", "Detailed reports"]
+      },
+      {
+        "title": "Community Engagement",
+        "description": "Connect with fellow donors, volunteers, and the communities you help. Share stories and experiences.",
+        "benefits": ["Discussion forums", "Volunteer matching", "Success stories"]
+      },
+      {
+        "title": "AI-Powered Matching",
+        "description": "Our intelligent system recommends campaigns aligned with your interests and giving history.",
+        "benefits": ["Personalized recommendations", "Smart notifications", "Trend analysis"]
+      },
+      {
+        "title": "Global Reach",
+        "description": "Support causes in 85+ countries. From local community projects to international relief efforts.",
+        "benefits": ["Worldwide campaigns", "Multi-currency support", "Local partnerships"]
+      },
+      {
+        "title": "Secure Payments",
+        "description": "Industry-leading security with multiple payment options. One-time or recurring donations.",
+        "benefits": ["Bank-level encryption", "Multiple payment methods", "Auto-receipts"]
+      }
+    ]
+  },
+
+  "categories": [
+    { "name": "All Causes", "count": 156 },
+    { "name": "Education", "count": 34 },
+    { "name": "Healthcare", "count": 28 },
+    { "name": "Environment", "count": 22 },
+    { "name": "Water & Sanitation", "count": 18 },
+    { "name": "Food Security", "count": 15 },
+    { "name": "Economic Development", "count": 21 },
+    { "name": "Emergency Relief", "count": 18 }
+  ],
+
+  "campaigns": [
+    {
+      "id": "1",
+      "title": "Clean Water for Rural Villages",
+      "organization": "WaterAid Global",
+      "organizationLogo": "WA",
+      "category": "Water & Sanitation",
+      "description": "Providing sustainable clean water solutions to 50 villages in Sub-Saharan Africa through well construction and water purification systems.",
+      "longDescription": "Access to clean water is a fundamental human right, yet millions of people in rural Africa still lack this basic necessity. Our project aims to construct deep wells and install solar-powered water purification systems in 50 villages across Kenya, Tanzania, and Uganda. Each well will serve approximately 500 people, providing clean drinking water that will dramatically reduce waterborne diseases and improve overall community health.",
+      "location": "Sub-Saharan Africa",
+      "raised": 125000,
+      "goal": 200000,
+      "donors": 1847,
+      "daysLeft": 23,
+      "featured": true,
+      "urgent": false,
+      "impact": [
+        { "metric": "Villages Served", "value": "32" },
+        { "metric": "People Impacted", "value": "16,000+" },
+        { "metric": "Wells Built", "value": "28" }
+      ],
+      "updates": [
+        { "date": "2026-01-15", "title": "New well completed in Kibera", "content": "We're thrilled to announce the completion of our 28th well..." },
+        { "date": "2026-01-02", "title": "Q4 Impact Report Released", "content": "Our quarterly report shows significant progress..." }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Education for Every Child",
+      "organization": "Bright Futures Foundation",
+      "organizationLogo": "BF",
+      "category": "Education",
+      "description": "Building schools and providing educational materials to underserved communities in Southeast Asia.",
+      "longDescription": "Education is the most powerful tool we can use to change the world. This campaign focuses on building modern educational facilities in remote areas of Cambodia, Laos, and Myanmar where children often have to walk hours to reach the nearest school.",
+      "location": "Southeast Asia",
+      "raised": 89500,
+      "goal": 150000,
+      "donors": 1203,
+      "daysLeft": 45,
+      "featured": true,
+      "urgent": false,
+      "impact": [
+        { "metric": "Schools Built", "value": "12" },
+        { "metric": "Students Enrolled", "value": "3,400+" },
+        { "metric": "Teachers Trained", "value": "85" }
+      ],
+      "updates": [
+        { "date": "2026-01-20", "title": "New school opens in Siem Reap", "content": "Today marks a historic day as we opened our newest school..." }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Emergency Medical Aid - Gaza",
+      "organization": "Doctors Without Borders",
+      "organizationLogo": "DWB",
+      "category": "Healthcare",
+      "description": "Providing critical medical supplies and emergency healthcare services to conflict-affected areas.",
+      "longDescription": "In times of crisis, access to medical care can mean the difference between life and death. Our teams are on the ground providing emergency surgical care, treating the wounded, and ensuring essential medical supplies reach those who need them most.",
+      "location": "Middle East",
+      "raised": 450000,
+      "goal": 500000,
+      "donors": 8934,
+      "daysLeft": 7,
+      "featured": true,
+      "urgent": true,
+      "impact": [
+        { "metric": "Patients Treated", "value": "12,500+" },
+        { "metric": "Surgeries Performed", "value": "890" },
+        { "metric": "Medical Kits Distributed", "value": "5,000" }
+      ],
+      "updates": [
+        { "date": "2026-01-28", "title": "Medical supply convoy arrives", "content": "Despite challenging conditions, our supply convoy reached..." }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Reforestation Initiative",
+      "organization": "Green Earth Alliance",
+      "organizationLogo": "GE",
+      "category": "Environment",
+      "description": "Planting 1 million trees to combat climate change and restore biodiversity in deforested regions.",
+      "longDescription": "Forests are the lungs of our planet. This ambitious project aims to plant one million native trees across degraded lands in Brazil, Indonesia, and the Congo Basin, creating wildlife corridors and carbon sinks.",
+      "location": "Global",
+      "raised": 67800,
+      "goal": 120000,
+      "donors": 2156,
+      "daysLeft": 60,
+      "featured": false,
+      "urgent": false,
+      "impact": [
+        { "metric": "Trees Planted", "value": "456,000" },
+        { "metric": "Hectares Restored", "value": "1,200" },
+        { "metric": "Species Protected", "value": "150+" }
+      ],
+      "updates": []
+    },
+    {
+      "id": "5",
+      "title": "Women's Empowerment Program",
+      "organization": "SheRises Foundation",
+      "organizationLogo": "SR",
+      "category": "Economic Development",
+      "description": "Providing vocational training and microloans to women entrepreneurs in developing countries.",
+      "longDescription": "When you invest in a woman, you invest in her family and community. Our program provides business skills training, seed funding, and ongoing mentorship to help women start and grow their own businesses.",
+      "location": "South Asia",
+      "raised": 45200,
+      "goal": 80000,
+      "donors": 892,
+      "daysLeft": 35,
+      "featured": false,
+      "urgent": false,
+      "impact": [
+        { "metric": "Women Trained", "value": "2,100" },
+        { "metric": "Businesses Started", "value": "680" },
+        { "metric": "Families Supported", "value": "4,200+" }
+      ],
+      "updates": []
+    },
+    {
+      "id": "6",
+      "title": "Hunger Relief Program",
+      "organization": "Food for All",
+      "organizationLogo": "FA",
+      "category": "Food Security",
+      "description": "Distributing nutritious meals and establishing community food banks in food-insecure regions.",
+      "longDescription": "No one should go to bed hungry. Our hunger relief program operates food banks, mobile kitchens, and nutrition education programs to combat food insecurity in urban and rural communities.",
+      "location": "North America",
+      "raised": 178000,
+      "goal": 250000,
+      "donors": 4521,
+      "daysLeft": 15,
+      "featured": false,
+      "urgent": false,
+      "impact": [
+        { "metric": "Meals Served", "value": "2.1M" },
+        { "metric": "Families Fed", "value": "45,000" },
+        { "metric": "Food Banks Established", "value": "28" }
+      ],
+      "updates": []
+    }
+  ],
+
+  "organizations": [
+    { "name": "WaterAid Global", "code": "WA", "campaigns": ["Clean Water for Rural Villages"] },
+    { "name": "Bright Futures Foundation", "code": "BF", "campaigns": ["Education for Every Child"] },
+    { "name": "Doctors Without Borders", "code": "DWB", "campaigns": ["Emergency Medical Aid - Gaza"] },
+    { "name": "Green Earth Alliance", "code": "GE", "campaigns": ["Reforestation Initiative"] },
+    { "name": "SheRises Foundation", "code": "SR", "campaigns": ["Women's Empowerment Program"] },
+    { "name": "Food for All", "code": "FA", "campaigns": ["Hunger Relief Program"] }
+  ],
+
+  "testimonials": [
+    {
+      "id": "1",
+      "name": "Sarah Mitchell",
+      "role": "Monthly Donor",
+      "content": "ImpactBridge transformed how I give. The transparency and impact tracking help me see exactly where my donations go and the difference they make.",
+      "rating": 5
+    },
+    {
+      "id": "2",
+      "name": "Dr. James Okonkwo",
+      "role": "NGO Director, HealthFirst Africa",
+      "content": "As an NGO leader, this platform has revolutionized our fundraising. The AI-powered donor matching has increased our donations by 40%.",
+      "rating": 5
+    },
+    {
+      "id": "3",
+      "name": "Emily Chen",
+      "role": "Volunteer Coordinator",
+      "content": "The community features make it easy to engage volunteers and keep them connected to our mission. It's more than just a donation platform.",
+      "rating": 5
+    }
+  ],
+
+  "volunteer_opportunities": [
+    {
+      "id": "1",
+      "title": "Community Outreach Coordinator",
+      "organization": "WaterAid Global",
+      "location": "Remote / Flexible",
+      "type": "Part-time",
+      "skills": ["Communication", "Social Media", "Event Planning"],
+      "commitment": "5-10 hours/week",
+      "description": "Help spread awareness about clean water initiatives through community events and social media campaigns."
+    },
+    {
+      "id": "2",
+      "title": "Teaching Assistant",
+      "organization": "Bright Futures Foundation",
+      "location": "On-site - Cambodia",
+      "type": "Full-time",
+      "skills": ["Teaching", "English", "Patience"],
+      "commitment": "3-6 months",
+      "description": "Assist local teachers in classrooms and help develop educational materials for students."
+    },
+    {
+      "id": "3",
+      "title": "Medical Supply Coordinator",
+      "organization": "Doctors Without Borders",
+      "location": "Remote",
+      "type": "Part-time",
+      "skills": ["Logistics", "Data Entry", "Organization"],
+      "commitment": "10-15 hours/week",
+      "description": "Help coordinate medical supply chains and maintain inventory databases."
+    },
+    {
+      "id": "4",
+      "title": "Tree Planting Volunteer",
+      "organization": "Green Earth Alliance",
+      "location": "Various Locations",
+      "type": "Flexible",
+      "skills": ["Physical Fitness", "Teamwork", "Environmental Interest"],
+      "commitment": "Weekend events",
+      "description": "Join our tree planting events and help restore forests in your local area."
+    }
+  ],
+
+  "community_posts": [
+    {
+      "id": "1",
+      "author": "Maria Santos",
+      "role": "Volunteer",
+      "content": "Just returned from an incredible week helping build a school in Cambodia with Bright Futures. The children's smiles made every moment worthwhile. If you're considering volunteering abroad, I highly recommend it!",
+      "likes": 234,
+      "comments": 45,
+      "timestamp": "2 hours ago"
+    },
+    {
+      "id": "2",
+      "author": "WaterAid Global",
+      "role": "Organization",
+      "content": "MILESTONE REACHED: Thanks to our amazing donors, we've just completed our 28th well in Kenya! This well will provide clean water to over 500 people. Thank you for making this possible!",
+      "likes": 567,
+      "comments": 89,
+      "timestamp": "5 hours ago"
+    },
+    {
+      "id": "3",
+      "author": "David Kim",
+      "role": "Monthly Donor",
+      "content": "I've been a monthly donor to three campaigns for the past year, and the impact reports I receive are incredible. It's so rewarding to see exactly how my contributions are making a difference.",
+      "likes": 123,
+      "comments": 28,
+      "timestamp": "1 day ago"
+    }
+  ],
+
+  "ai_features": [
+    {
+      "id": "donor-matching",
+      "title": "AI Donor Matching",
+      "description": "Our AI analyzes donor preferences, giving history, and interests to recommend campaigns they're most likely to support.",
+      "status": "active",
+      "benefits": ["40% higher donation conversion rates", "Personalized campaign recommendations", "Smart notification timing"],
+      "useCases": ["Matching donors with aligned causes", "Predicting optimal donation amounts", "Identifying potential major donors"]
+    },
+    {
+      "id": "impact-prediction",
+      "title": "Impact Prediction Engine",
+      "description": "Machine learning models predict campaign success and help NGOs optimize their fundraising strategies.",
+      "status": "active",
+      "benefits": ["Accurate fundraising forecasts", "Campaign optimization suggestions", "Resource allocation insights"],
+      "useCases": ["Forecasting campaign completion dates", "Suggesting goal adjustments", "Identifying high-potential campaigns"]
+    },
+    {
+      "id": "content-generation",
+      "title": "AI Content Assistant",
+      "description": "Generate compelling campaign descriptions, updates, and thank-you messages using AI.",
+      "status": "beta",
+      "benefits": ["Save hours on content creation", "Consistent brand messaging", "Multi-language support"],
+      "useCases": ["Writing campaign descriptions", "Creating donor thank-you messages", "Generating impact reports"]
+    },
+    {
+      "id": "fraud-detection",
+      "title": "Fraud Detection System",
+      "description": "AI-powered monitoring to detect and prevent fraudulent activities, protecting both donors and NGOs.",
+      "status": "active",
+      "benefits": ["Real-time transaction monitoring", "Suspicious pattern detection", "Automated verification"],
+      "useCases": ["Verifying NGO legitimacy", "Detecting unusual donation patterns", "Protecting donor information"]
+    },
+    {
+      "id": "chatbot",
+      "title": "AI Support Chatbot",
+      "description": "24/7 intelligent chatbot to answer donor questions, guide users, and provide instant support.",
+      "status": "active",
+      "benefits": ["Instant response to queries", "Guided donation process", "Multi-language support"],
+      "useCases": ["Answering donation FAQs", "Helping find relevant campaigns", "Processing simple requests"]
+    },
+    {
+      "id": "sentiment-analysis",
+      "title": "Community Sentiment Analysis",
+      "description": "Analyze community feedback and social media to understand public perception and improve engagement.",
+      "status": "beta",
+      "benefits": ["Real-time sentiment tracking", "Crisis detection alerts", "Engagement optimization"],
+      "useCases": ["Monitoring campaign reception", "Identifying community concerns", "Measuring brand health"]
+    }
+  ],
+
+  "ai_use_cases_by_audience": {
+    "donors": [
+      { "name": "Personalized Campaign Recommendations", "description": "AI analyzes your interests and past donations to suggest causes you'll care about.", "location": "Donor Dashboard > Recommended For You section" },
+      { "name": "Smart Search", "description": "Find campaigns using natural language like 'education projects in Africa'.", "location": "Campaign Discovery > Search bar" },
+      { "name": "Impact Predictions", "description": "See AI estimates of how your donation will create real-world impact.", "location": "Campaign Details > Impact Calculator" },
+      { "name": "24/7 AI Assistant", "description": "Get instant answers about campaigns, NGOs, and donation processes.", "location": "Floating chat widget on all pages" }
+    ],
+    "ngos": [
+      { "name": "Campaign Optimization Suite", "description": "AI suggests title improvements, optimal goals, and best launch timing.", "location": "NGO Dashboard > Create Campaign" },
+      { "name": "Donor Segmentation & Insights", "description": "ML clusters donors by behavior for targeted engagement strategies.", "location": "NGO Dashboard > Donor Analytics" },
+      { "name": "Automated Impact Reports", "description": "Generate professional donor reports from campaign data automatically.", "location": "NGO Dashboard > Reports section" },
+      { "name": "Predictive Fundraising", "description": "Forecast donation trends and identify at-risk donors before they lapse.", "location": "NGO Dashboard > AI Insights panel" }
+    ],
+    "volunteers": [
+      { "name": "Smart Opportunity Matching", "description": "AI matches your skills and availability with volunteer opportunities.", "location": "Volunteer Page > Opportunities section" },
+      { "name": "Skill-Based Recommendations", "description": "Get suggestions based on your professional background and interests.", "location": "Volunteer Profile > Recommended roles" },
+      { "name": "Schedule Optimization", "description": "AI helps find opportunities that fit your calendar.", "location": "Volunteer Dashboard > Calendar view" },
+      { "name": "Impact Tracking", "description": "Automated logging and visualization of your volunteer contributions.", "location": "Volunteer Dashboard > My Impact" }
+    ]
+  },
+
+  "knowledge_base": [
+    {
+      "id": "kb-platform-about",
+      "type": "platform",
+      "title": "About ImpactBridge",
+      "content": "ImpactBridge is an AI-powered NGO fundraising and community platform. It connects donors with verified NGOs worldwide. Tagline: Connect Hearts, Transform Lives. The platform enables transparent fundraising, impact tracking, and community engagement for NGOs worldwide. Key stats: over ₹12.5M+ raised, 45,000+ active donors, 350+ NGOs supported, 85+ countries reached. Features include verified NGOs, real-time impact tracking, community engagement, AI-powered campaign matching, global reach in 85+ countries, and secure payments with one-time or recurring donations."
+    },
+    {
+      "id": "kb-campaign-1",
+      "type": "campaign",
+      "title": "Clean Water for Rural Villages",
+      "content": "Campaign by WaterAid Global. Category: Water & Sanitation. Location: Sub-Saharan Africa. Providing sustainable clean water solutions to 50 villages through well construction and water purification systems. Long description: Access to clean water is a fundamental human right. The project constructs deep wells and installs solar-powered water purification systems in 50 villages across Kenya, Tanzania, and Uganda. Each well serves approximately 500 people. Impact: 32 villages served, 16,000+ people impacted, 28 wells built. Raised ₹125,000 of ₹200,000 goal. 1,847 donors. 23 days left."
+    },
+    {
+      "id": "kb-campaign-2",
+      "type": "campaign",
+      "title": "Education for Every Child",
+      "content": "Campaign by Bright Futures Foundation. Category: Education. Location: Southeast Asia. Building schools and providing educational materials to underserved communities in Cambodia, Laos, and Myanmar. Education is the most powerful tool to change the world. Impact: 12 schools built, 3,400+ students enrolled, 85 teachers trained. Raised ₹89,500 of ₹150,000 goal. 1,203 donors. 45 days left."
+    },
+    {
+      "id": "kb-campaign-3",
+      "type": "campaign",
+      "title": "Emergency Medical Aid - Gaza",
+      "content": "Campaign by Doctors Without Borders. Category: Healthcare. Location: Middle East. Urgent campaign. Providing critical medical supplies and emergency healthcare services to conflict-affected areas. Teams provide emergency surgical care, treat the wounded, and ensure essential medical supplies reach those in need. Impact: 12,500+ patients treated, 890 surgeries performed, 5,000 medical kits distributed. Raised ₹450,000 of ₹500,000 goal. 8,934 donors. 7 days left."
+    },
+    {
+      "id": "kb-campaign-4",
+      "type": "campaign",
+      "title": "Reforestation Initiative",
+      "content": "Campaign by Green Earth Alliance. Category: Environment. Location: Global. Planting 1 million trees to combat climate change and restore biodiversity. The project plants native trees across degraded lands in Brazil, Indonesia, and the Congo Basin, creating wildlife corridors and carbon sinks. Impact: 456,000 trees planted, 1,200 hectares restored, 150+ species protected. Raised ₹67,800 of ₹120,000 goal. 2,156 donors. 60 days left."
+    },
+    {
+      "id": "kb-campaign-5",
+      "type": "campaign",
+      "title": "Women's Empowerment Program",
+      "content": "Campaign by SheRises Foundation. Category: Economic Development. Location: South Asia. Providing vocational training and microloans to women entrepreneurs in developing countries. The program provides business skills training, seed funding, and mentorship. Impact: 2,100 women trained, 680 businesses started, 4,200+ families supported. Raised ₹45,200 of ₹80,000 goal. 892 donors. 35 days left."
+    },
+    {
+      "id": "kb-campaign-6",
+      "type": "campaign",
+      "title": "Hunger Relief Program",
+      "content": "Campaign by Food for All. Category: Food Security. Location: North America. Distributing nutritious meals and establishing community food banks in food-insecure regions. The program operates food banks, mobile kitchens, and nutrition education. Impact: 2.1M meals served, 45,000 families fed, 28 food banks established. Raised ₹178,000 of ₹250,000 goal. 4,521 donors. 15 days left."
+    },
+    {
+      "id": "kb-categories",
+      "type": "categories",
+      "title": "Campaign categories",
+      "content": "ImpactBridge campaigns are organized by cause: All Causes (156), Education (34), Healthcare (28), Environment (22), Water & Sanitation (18), Food Security (15), Economic Development (21), Emergency Relief (18)."
+    },
+    {
+      "id": "kb-volunteer-1",
+      "type": "volunteer",
+      "title": "Community Outreach Coordinator at WaterAid Global",
+      "content": "Remote or flexible. Part-time. Skills: Communication, Social Media, Event Planning. Commitment: 5-10 hours per week. Help spread awareness about clean water initiatives through community events and social media campaigns."
+    },
+    {
+      "id": "kb-volunteer-2",
+      "type": "volunteer",
+      "title": "Teaching Assistant at Bright Futures Foundation",
+      "content": "On-site in Cambodia. Full-time. Skills: Teaching, English, Patience. Commitment: 3-6 months. Assist local teachers in classrooms and help develop educational materials for students."
+    },
+    {
+      "id": "kb-volunteer-3",
+      "type": "volunteer",
+      "title": "Medical Supply Coordinator at Doctors Without Borders",
+      "content": "Remote. Part-time. Skills: Logistics, Data Entry, Organization. Commitment: 10-15 hours per week. Help coordinate medical supply chains and maintain inventory databases."
+    },
+    {
+      "id": "kb-volunteer-4",
+      "type": "volunteer",
+      "title": "Tree Planting Volunteer at Green Earth Alliance",
+      "content": "Various locations. Flexible. Skills: Physical Fitness, Teamwork, Environmental Interest. Commitment: Weekend events. Join tree planting events and help restore forests in your local area."
+    },
+    {
+      "id": "kb-ai-features",
+      "type": "ai",
+      "title": "AI features on ImpactBridge",
+      "content": "ImpactBridge offers: AI Donor Matching (recommends campaigns by preferences and history, 40% higher conversion); Impact Prediction Engine (forecasts campaign success); AI Content Assistant (campaign descriptions and thank-you messages); Fraud Detection (monitors transactions and protects donors); AI Support Chatbot (24/7 answers and donation guidance); Community Sentiment Analysis (feedback and engagement insights). For donors: personalized recommendations, smart search, impact predictions, 24/7 AI assistant. For NGOs: campaign optimization, donor segmentation, automated impact reports, predictive fundraising. For volunteers: opportunity matching, skill-based recommendations, schedule optimization, impact tracking."
+    },
+    {
+      "id": "kb-how-to-donate",
+      "type": "faq",
+      "title": "How to donate",
+      "content": "Go to Discover Campaigns, choose a campaign, select amount or enter custom amount, choose one-time or monthly donation, optionally cover transaction fees, then click Donate Now. After donation you can receive a thank-you message on WhatsApp. Payments are secure with bank-level encryption."
+    },
+    {
+      "id": "kb-ngos",
+      "type": "organizations",
+      "title": "NGOs on the platform",
+      "content": "Verified organizations: WaterAid Global (clean water), Bright Futures Foundation (education), Doctors Without Borders (healthcare), Green Earth Alliance (environment), SheRises Foundation (women empowerment), Food for All (hunger relief). Every NGO is vetted with background checks, financial audits, and impact verification."
+    }
+  ]
+}
